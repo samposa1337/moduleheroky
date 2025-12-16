@@ -204,7 +204,7 @@ class HerokuTimeModule(loader.Module):
             await utils.answer(message, "❌ Неверный timestamp. Используйте целое число.")
 
     @loader.command(ru_doc="Показать информацию о временной зоне сервера")
-    async英雄 serverinfocmd(self, message):
+    async def serverinfocmd(self, message):
         """Информация о времени на сервере"""
         import time
         import os
