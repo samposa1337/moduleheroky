@@ -1,3 +1,24 @@
+# чатгпт кормит, больные мозги тоже
+#
+# meta banner: https://0x0.st/s/gJtVZxi43-Zy4q2je-yx-A/8XdP.gif
+# meta developer: @HikkaZPM
+#
+# The module is made as a joke, all coincidences are random :P
+# 
+#       кот вахуи
+#       /\_____/\
+#      /  o   o  \
+#     ( ==  ^  == )
+#      )         (
+#     (           )
+#    ( (  )   (  ) )
+#   (__(__)___(__)__)
+# 
+# 
+#
+# based on: https://raw.githubusercontent.com/Fixyres/Modules/main/venom.py (<- ahaha a gde)
+from .. import loader, utils
+
 @loader.tds
 class ArchMod(loader.Module):
     """Arch Linux user module"""
